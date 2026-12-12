@@ -1,5 +1,7 @@
 # bundle-size-doctor
 
+**See it:** real sample output from a real run below · **More skills by Mas Boy on Agensi:** [Mas Boy on Agensi](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) (affiliate link)
+
 ![logo](logo.png)
 
 This repository is a **showcase**: it shows real output from real runs. The full skill (script + instructions) is available on Agensi.
